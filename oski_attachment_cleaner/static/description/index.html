@@ -1,0 +1,39 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">Attachment Cleaner</h1>
+    <p style="color: #6b7280; font-size: 17px;">Orphans, redundant copies, filestore size &mdash; and a purge that leaves a trail.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">A database's filestore ages badly. Migrations, cascading deletions at the database level and failed imports leave behind attachments that no longer point to anything. Odoo offers no inventory of them, and its automatic cleanup only touches what it produced itself.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">🔎 <strong>A report before anything else</strong> &mdash; the module counts, weighs and names; it only deletes on a second action.</li>
+    <li style="line-height: 1.6; color: #374151;">🧷 <strong>Two criteria, no more</strong> &mdash; orphans, and redundant copies on the <em>same</em> document. The same file on two different documents is never touched: a template contract attached to two customers must stay that way.</li>
+    <li style="line-height: 1.6; color: #374151;">🛡️ <strong>An explicit safety net</strong> &mdash; binary field values, files served by a URL, public attachments, views, and anything more recent than the minimum age: never offered.</li>
+    <li style="line-height: 1.6; color: #374151;">🧾 <strong>Every purge leaves its trail</strong> &mdash; who, when, how many attachments, how many bytes, on which criteria, and the list of deleted files.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Real screenshots</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. A report before any deletion</h3>
+  <p style="line-height: 1.6; color: #374151;">Five orphans whose document no longer exists and two redundant copies of the same price list, listed one by one with their size, next to the total size of the store.</p>
+  <p><img src="screenshot_01_scan.png" alt="Attachment cleanup report listing orphans and redundant copies" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. Every purge leaves a trace</h3>
+  <p style="line-height: 1.6; color: #374151;">Who purged, when, how many files, how many bytes and on which criteria.</p>
+  <p><img src="screenshot_02_purges.png" alt="History of attachment purges" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">The purge <strong>replays the report</strong> instead of trusting the saved selection: in between, the database kept on living.</li>
+    <li style="line-height: 1.6; color: #374151;">An attachment whose model disappeared along with its module is not flagged as an orphan: reinstalling the module would make it useful again, and a purge cannot be undone.</li>
+    <li style="line-height: 1.6; color: #374151;"><strong>Open source</strong> module, LGPL-3 license &mdash; no subscription, no external dependency.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Going further</h2>
+  <p style="line-height: 1.6; color: #374151;">Cleaning attachments is maintenance; organizing them is a job in itself. The OdooSkills range offers full document management &mdash; filing, versions, per-folder access rights, electronic signature.</p>
+
+  <p style="line-height: 1.6; color: #6b7280;">LGPL-3 license &mdash; compatible with Odoo 18.0 Community and Enterprise. Support: apps@odooskills.com.</p>
+
+</section>

@@ -1,0 +1,47 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">OSKI Dashboard &mdash; dashboard builder</h1>
+    <p style="color: #6b7280; font-size: 17px;">Build your own Odoo dashboards by drag-and-drop: KPIs, charts, lists and gauges fed live &mdash; with the access rights of the user looking at them, never as admin.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">Odoo Community offers no customizable dashboard: the figures that matter are scattered across list views, pivots and Excel exports redone every Monday. To follow monthly revenue, a pipeline or top customers at a glance, you need one screen that puts them side by side. This module brings that dashboard builder &mdash; without writing a single line of code.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">🧩 <strong>Drag-and-drop builder</strong> &mdash; place, resize and rearrange your widgets on a 12-column grid, right on screen; the layout is saved per dashboard.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">📊 <strong>9 widget types</strong> &mdash; numeric KPI, bars, lines, areas, pie, donut, Top N list, gauge with target and text block, rendered with Chart.js.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">📅 <strong>Calendar periods + previous-period comparison</strong> &mdash; today, this week, this month, this quarter, this year, last 7/30/90 days, last 12 months&hellip; and an automatic % delta vs the previous period on KPIs.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">🔁 <strong>Multiple dashboards, favorites and auto-refresh</strong> &mdash; as many dashboards as you need, per-user favorites, automatic reload every N seconds if you wish.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">⚙️ <strong>Any Odoo model</strong> &mdash; each widget targets a model, a filter (domain), a "group by" (granularity from day to year), a measure (sum, average, min, max or count) and a Top N.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">🔒 <strong>Real security, not cosmetic</strong> &mdash; each widget reads its data with the access rights of the logged-in user (never as admin); owner / read-sharing by group record rules, and a "Dashboards Manager" role that sees everything.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">In pictures</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. A sales dashboard, built without code</h3>
+  <p style="line-height: 1.6; color: #374151;">Revenue and orders this month against last month, the average order of the quarter, the annual target gauge, revenue month by month, the split by salesperson and the top five customers: all read live from the sales orders.</p>
+  <p><img src="screenshot_01_dashboard.png" alt="Sales dashboard: KPIs with previous-period comparison, target gauge, monthly bar chart, donut by salesperson, top 5 customers" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. Edit mode: move, resize, add</h3>
+  <p style="line-height: 1.6; color: #374151;">One click on Edit Dashboard: every widget gets its edit and delete buttons and a resize handle, and + Widget adds a new one to the 12-column grid.</p>
+  <p><img src="screenshot_02_edit_mode.png" alt="Dashboard in edit mode with widget handles and the + Widget button" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">3. A widget set up from a few lists</h3>
+  <p style="line-height: 1.6; color: #374151;">Title, type, model, filter, grouping, measure and period: the monthly revenue chart is these few fields, with no SQL and no XML view.</p>
+  <p><img src="screenshot_03_widget_editor.png" alt="Widget editor: title, type, model, filter, group by, measure, period" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">Customizable dashboards built on your own Odoo data &mdash; no external BI tool to set up.</li>
+    <li style="line-height: 1.6; color: #374151;">Open source, with no third-party service or API key: everything runs inside your Odoo.</li>
+    <li style="line-height: 1.6; color: #374151;">Designed to be shared with peace of mind: what a user sees in a widget is exactly what their Odoo access rights allow them to see.</li>
+  </ul>
+
+  <div style="background: #f8f9fb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 18px 20px; margin: 28px 0;">
+    <h3 style="font-size: 17px; font-weight: 700; margin: 0 0 8px; color: #714B67;">Part of the Dashboards suite</h3>
+    <p style="line-height: 1.6; color: #374151; margin: 0;">Complete it with <strong>OSKI Dashboard Pro</strong> (funnel, radar, heatmap, pivot, map, cross-filters, drill-down, TV mode) and <strong>OSKI Dashboard Gantt</strong> (Gantt planning widget).</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #6b7280; margin-top: 28px;">LGPL-3 license &mdash; compatible with Odoo 18.0. Support: <a href="mailto:apps@odooskills.com" style="color: #714B67;">apps@odooskills.com</a>.</p>
+
+</section>

@@ -1,0 +1,40 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">Record Audit Log</h1>
+    <p style="color: #6b7280; font-size: 17px;">Who created, changed or deleted what — on the models you choose, without writing a line of code.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">Odoo's native tracking only covers fields marked "tracking" on models that have a chatter. A price changed on a product form, a bank account rewritten, a line deleted from a technical table: none of it leaves a trace. The day you need to understand what happened, there is nothing to read.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">🔍 <strong>Any model you want</strong> — pick it, choose the tracked operations (create, update, delete), and it is in place.</li>
+    <li style="line-height: 1.6; color: #374151;">↔️ <strong>Before and after</strong> — every change is written out in plain words: <code style="background:#f8f9fb;padding:2px 6px;border-radius:5px;">Reference : C-STU → CLI-0067</code>.</li>
+    <li style="line-height: 1.6; color: #374151;">🎯 <strong>The fields that matter</strong> — limit monitoring to a list of fields, or leave it empty to track everything.</li>
+    <li style="line-height: 1.6; color: #374151;">🧾 <strong>The name at the time of the action</strong> — a deletion keeps the ID and the display name, the only information that cannot be recovered afterwards.</li>
+    <li style="line-height: 1.6; color: #374151;">⚙️ <strong>Without maintenance noise</strong> — operations run as superuser (installation, update, scheduled actions) are not logged.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Real screenshots</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. Who changed what, before and after</h3>
+  <p style="line-height: 1.6; color: #374151;">Creations in green, deletions in red, changes written out with the old and the new value, and the author on every line.</p>
+  <p><img src="screenshot_01_change_log.png" alt="Change log of contacts and sales orders" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. One rule per model</h3>
+  <p style="line-height: 1.6; color: #374151;">Choose the operations to log and, if you want, the fields to watch: here name, email, phone, salesperson, city and archiving of contacts.</p>
+  <p><img src="screenshot_02_rule_form.png" alt="Logging rule on contacts with watched fields" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">An answer to "who did this?" that does not depend on the chatter, and therefore works on technical models as well as business models.</li>
+    <li style="line-height: 1.6; color: #374151;">Attachments, images and related lists are deliberately ignored: their content does not fit on a log line, and forcing them in would make the log unreadable.</li>
+    <li style="line-height: 1.6; color: #374151;"><strong>Open source</strong> module, LGPL-3 license — no subscription, no external dependency.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Going further</h2>
+  <p style="line-height: 1.6; color: #374151;">Logging tells you what happened; access segregation prevents it from happening. The OdooSkills range includes segregation modules — by sales team, by department, by project, by accounting journal, by warehouse.</p>
+
+  <p style="line-height: 1.6; color: #6b7280;">License LGPL-3 — compatible with Odoo 18.0 Community and Enterprise. Support: apps@odooskills.com.</p>
+
+</section>

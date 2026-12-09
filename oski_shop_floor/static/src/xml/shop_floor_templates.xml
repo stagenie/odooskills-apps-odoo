@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="oski_shop_floor.App">
+        <div class="o_shop_floor">
+            <ScreenWorkcenter t-if="state.screen === 'workcenter'"
+                              workcenters="state.workcenters"
+                              onOpen.bind="openWorkcenter"/>
+            <ScreenOrders t-if="state.screen === 'orders'"
+                          orders="state.orders"
+                          onBack.bind="goHome"
+                          onOpen.bind="openOrder"/>
+            <ScreenDetail t-if="state.screen === 'detail'"
+                          detail="state.detail"
+                          orderId="state.orderId"
+                          onBack.bind="goOrders"/>
+        </div>
+    </t>
+
+    <t t-name="oski_shop_floor.ScreenWorkcenter">
+        <div class="o_sf_screen o_sf_workcenter">
+            <h1 class="o_sf_title">Work Centers</h1>
+            <div class="o_sf_grid">
+                <button class="o_sf_card" t-foreach="props.workcenters" t-as="wc" t-key="wc.id"
+                        t-on-click="() => props.onOpen(wc.id)">
+                    <span class="o_sf_card_name" t-out="wc.name"/>
+                    <span class="o_sf_badges">
+                        <span class="o_sf_badge o_sf_progress" t-if="wc.count_progress">
+                            <t t-out="wc.count_progress"/> in progress
+                        </span>
+                        <span class="o_sf_badge o_sf_ready">
+                            <t t-out="wc.count_ready"/> to do
+                        </span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </t>
+
+    <t t-name="oski_shop_floor.ScreenOrders">
+        <div class="o_sf_screen o_sf_orders">
+            <div class="o_sf_header">
+                <button class="o_sf_back" t-on-click="() => props.onBack()">← Work Centers</button>
+                <h1 class="o_sf_title">Work Orders</h1>
+            </div>
+            <div class="o_sf_list">
+                <button class="o_sf_row" t-foreach="props.orders" t-as="o" t-key="o.id"
+                        t-att-class="{ 'o_sf_row_active': o.state === 'progress' }"
+                        t-on-click="() => props.onOpen(o.id)">
+                    <span class="o_sf_row_main">
+                        <span class="o_sf_row_name" t-out="o.name"/>
+                        <span class="o_sf_row_sub" t-out="o.product_name"/>
+                    </span>
+                    <span class="o_sf_row_state" t-if="o.state === 'progress'">In Progress</span>
+                    <span class="o_sf_row_state" t-else="">To Do</span>
+                </button>
+                <div class="o_sf_empty" t-if="!props.orders.length">No work order on this work center.</div>
+            </div>
+        </div>
+    </t>
+
+    <t t-name="oski_shop_floor.ScreenDetail">
+        <div class="o_sf_screen o_sf_detail">
+            <div class="o_sf_header">
+                <button class="o_sf_back" t-on-click="() => props.onBack()">← Orders</button>
+                <h1 class="o_sf_title" t-out="wo.name"/>
+            </div>
+
+            <div class="o_sf_meta">
+                <span t-out="wo.product_name"/> · <span t-out="wo.production_name"/>
+                <span class="o_sf_state" t-out="stateLabel"/>
+            </div>
+
+            <div class="o_sf_timer" t-att-class="{ 'o_sf_timer_running': wo.running }">
+                <span class="o_sf_timer_value" t-out="timer"/>
+                <span class="o_sf_timer_expected" t-if="wo.duration_expected">/ <t t-out="expected"/></span>
+            </div>
+
+            <div class="o_sf_actions">
+                <button class="o_sf_btn o_sf_start" t-if="!wo.is_user_working and wo.state !== 'done' and wo.state !== 'cancel'"
+                        t-on-click="() => this.start()">Start Work</button>
+                <button class="o_sf_btn o_sf_pause" t-if="wo.state === 'progress' and wo.is_user_working"
+                        t-on-click="() => this.pause()">Pause</button>
+                <button class="o_sf_btn o_sf_finish" t-if="wo.state === 'progress'"
+                        t-on-click="() => this.finish()">Finish</button>
+            </div>
+
+            <div class="o_sf_qty">
+                <label>Produced Quantity</label>
+                <input type="number" step="1" min="0" t-att-value="wo.qty_producing"
+                       t-on-change="(ev) => this.setQty(ev)"/>
+                <span class="o_sf_qty_target">/ <t t-out="wo.qty_production"/></span>
+            </div>
+
+            <div class="o_sf_scanbox">
+                <input type="text" class="o_sf_scan_input" placeholder="Scan or type a barcode"
+                       t-on-change="(ev) => { this.onScan(ev.target.value); ev.target.value=''; }"/>
+            </div>
+
+            <div class="o_sf_components">
+                <h2 t-if="wo.components.length">Components</h2>
+                <div class="o_sf_comp_row" t-foreach="wo.components" t-as="comp" t-key="comp.move_id">
+                    <span class="o_sf_comp_name" t-out="comp.product_name"/>
+                    <span class="o_sf_comp_qty"><t t-out="comp.qty_done"/> / <t t-out="comp.qty_demand"/></span>
+                    <button class="o_sf_comp_add" t-on-click="() => this.incComponent(comp)">+1</button>
+                </div>
+            </div>
+        </div>
+    </t>
+
+</templates>

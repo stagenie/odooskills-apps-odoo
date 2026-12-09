@@ -1,0 +1,43 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">Email Queue Monitor</h1>
+    <p style="color: #6b7280; font-size: 17px;">Find out the same day that your emails have stopped going out — not three months later.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">A misconfigured outgoing server makes no noise. Emails pile up in <code>mail.mail</code>, the queue grows, and nobody finds out until a customer asks why they never received their invoice. Odoo can resend a failed email; it monitors nothing.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">🩺 <strong>A daily checkup</strong> — how many are waiting, how many have failed, how long the oldest one has been waiting, and for what reasons.</li>
+    <li style="line-height: 1.6; color: #374151;">🚨 <strong>An alert that does not go through email</strong> — warning about a dead queue by sending an email would mean asking the patient to deliver their own diagnosis. The alert is an activity, readable in the interface whatever the state of the outgoing server.</li>
+    <li style="line-height: 1.6; color: #374151;">🔕 <strong>Only one open alert at a time</strong> — an outage lasting weeks does not produce one activity per day, otherwise nobody would read them anymore.</li>
+    <li style="line-height: 1.6; color: #374151;">↩️ <strong>Bulk resend</strong> — one button puts everything that failed back in the queue, once the server is fixed.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Real screenshots</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. The state of the queue, day after day</h3>
+  <p style="line-height: 1.6; color: #374151;">Three healthy days, then four failed checks: you can read the day the outgoing server stopped sending.</p>
+  <p><img src="screenshot_01_checks.png" alt="Daily email queue checks, healthy then failed" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. How many, since when, and why</h3>
+  <p style="line-height: 1.6; color: #374151;">Each check counts pending and failed emails, measures the oldest pending one and groups the failures by cause.</p>
+  <p><img src="screenshot_02_check.png" alt="Email queue check with counts and causes" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">3. The emails concerned, ready to resend</h3>
+  <p style="line-height: 1.6; color: #374151;">From the check, the failed emails: quotation, invoice, reminder. Once the server is fixed, each one goes back to the queue with Retry.</p>
+  <p><img src="screenshot_03_failed.png" alt="Failed emails opened from a queue check" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">The stalled-queue threshold is set with a system parameter; everything else works without configuration.</li>
+    <li style="line-height: 1.6; color: #374151;">A test checks that the alert itself sends no email: the promise is verifiable, not just declared.</li>
+    <li style="line-height: 1.6; color: #374151;"><strong>Open source</strong> module, LGPL-3 license — no subscription, no external dependency.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Going further</h2>
+  <p style="line-height: 1.6; color: #374151;">Monitoring the queue is one thing; answering customers is another. The OdooSkills range includes a complete Helpdesk family — tickets, response-time commitments, knowledge base — and a scheduled actions monitor, its natural neighbor.</p>
+
+  <p style="line-height: 1.6; color: #6b7280;">License LGPL-3 — compatible with Odoo 18.0 Community and Enterprise. Support: apps@odooskills.com.</p>
+
+</section>
