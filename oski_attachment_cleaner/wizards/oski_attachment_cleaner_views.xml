@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="oski_attachment_cleaner_view_form" model="ir.ui.view">
+        <field name="name">oski.attachment.cleaner.form</field>
+        <field name="model">oski.attachment.cleaner</field>
+        <field name="arch" type="xml">
+            <form string="Attachment Cleanup">
+                <group>
+                    <group string="What to Look For">
+                        <field name="include_orphans"/>
+                        <field name="include_duplicates"/>
+                        <field name="min_age_days"/>
+                    </group>
+                    <group string="What Was Found" invisible="not scanned">
+                        <field name="scanned" invisible="1"/>
+                        <field name="orphan_count"/>
+                        <field name="duplicate_count"/>
+                        <field name="candidate_size"/>
+                        <field name="store_size"/>
+                    </group>
+                </group>
+                <div class="alert alert-info" role="status" invisible="scanned">
+                    The scan deletes nothing. Read it before purging.
+                </div>
+                <field name="candidate_count" invisible="1"/>
+                <separator string="Selected Attachments" invisible="not scanned"/>
+                <field name="candidate_preview" nolabel="1" readonly="1"
+                       invisible="not scanned"/>
+                <footer>
+                    <button name="action_scan" type="object" string="Scan" class="btn-primary"/>
+                    <button name="action_purge" type="object" string="Purge"
+                            class="btn-danger" invisible="not scanned or candidate_count == 0"
+                            confirm="These attachments will be permanently deleted. Continue?"/>
+                    <button string="Close" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="oski_attachment_cleaner_action" model="ir.actions.act_window">
+        <field name="name">Attachment Cleanup</field>
+        <field name="res_model">oski.attachment.cleaner</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="oski_attachment_cleaner_menu"
+              name="Attachment Cleanup"
+              parent="base.next_id_9"
+              action="oski_attachment_cleaner_action"
+              sequence="20"
+              groups="base.group_system"/>
+</odoo>

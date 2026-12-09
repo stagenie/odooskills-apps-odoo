@@ -1,0 +1,42 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">List Row Colors</h1>
+    <p style="color: #6b7280; font-size: 17px;">Highlight your urgent orders, overdue invoices or critical products — without touching a single line of code.</p>
+    </div>
+
+  <p style="line-height: 1.6; color: #374151;">In Odoo, coloring a list row requires editing XML and knowing the syntax of the <code style="background: #f8f9fb; padding: 2px 6px; border-radius: 5px;">decoration-*</code> attributes — a job for developers. The result: operational teams see uniform lists and have to open each record to tell urgent cases from normal ones. Sorting is not enough: you need to read the status instantly from the color.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">🎨 <strong>Visual rules without code</strong> — define a simple Python condition (<code style="background: #f8f9fb; padding: 2px 6px; border-radius: 5px;">state == 'done'</code>, <code style="background: #f8f9fb; padding: 2px 6px; border-radius: 5px;">amount_total &gt; 1000</code>) and pick the color: blue, green, orange, <span style="color: #dc2626;">red</span> or gray.</li>
+    <li style="line-height: 1.6; color: #374151;">⚡ <strong>Instant application on any model</strong> — sales, purchases, invoices, inventory, projects… every Odoo list can be configured from a single interface, without editing the existing XML views.</li>
+    <li style="line-height: 1.6; color: #374151;">🔁 <strong>Inherited view generated and managed automatically</strong> — when a rule is saved, the module creates (or updates) the matching inherited view; when it is deleted, the view is cleanly removed.</li>
+    <li style="line-height: 1.6; color: #374151;">✅ <strong>On-the-fly activation/deactivation</strong> — switch a rule off without deleting it using the toggle button, ideal for seasonal coloring or one-off campaigns.</li>
+    <li style="line-height: 1.6; color: #374151;">📊 <strong>Rules ordered by sequence</strong> — drag and drop the rules to control priority when several conditions apply to the same model.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Real screenshots</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. Lists that speak for themselves</h3>
+  <p style="line-height: 1.6; color: #374151;">Large orders in blue, quotations waiting for an answer in orange, cancelled orders greyed out: three rules, no view edited by hand.</p>
+  <p><img src="screenshot_01_colored_quotations.png" alt="Quotation list colored by three rules" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. A model, a condition, a color</h3>
+  <p style="line-height: 1.6; color: #374151;">The condition is a short Python expression on the fields of the list (amount_total &gt; 5000). The inherited view is generated and kept up to date for you.</p>
+  <p><img src="screenshot_02_rule_form.png" alt="Color rule form for large sales orders" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">3. All the rules on one screen</h3>
+  <p style="line-height: 1.6; color: #374151;">Rules are ordered by sequence and can be switched off without being deleted.</p>
+  <p><img src="screenshot_03_rules.png" alt="List of the row color rules" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">Save a round trip to a developer for every coloring request — set it up yourself in 30 seconds from Settings.</li>
+    <li style="line-height: 1.6; color: #374151;">Reduce processing errors: teams visually spot the records to handle before even opening a filter.</li>
+    <li style="line-height: 1.6; color: #374151;">No external dependency — the module only uses Odoo's native <code style="background: #f8f9fb; padding: 2px 6px; border-radius: 5px;">decoration-*</code> mechanism, guaranteed compatible with every list view of the platform.</li>
+    <li style="line-height: 1.6; color: #374151;"><strong>Open source</strong> module — works on Community and Enterprise with no extra subscription.</li>
+  </ul>
+
+  <p style="line-height: 1.6; color: #6b7280;">License LGPL-3 — compatible with Odoo 19.0. Support: apps@odooskills.com.</p>
+
+</section>

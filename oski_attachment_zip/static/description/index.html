@@ -1,0 +1,40 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">Attachments as ZIP</h1>
+    <p style="color: #6b7280; font-size: 17px;">All the files of a record &mdash; or of several &mdash; in a single ZIP.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">Odoo 19 can zip the files <em>of one message</em> in the chatter. Nobody files their documents that way: an order carries the signed delivery slip in one message, the drawing in another, the statement in the attachment box. Sending them to the engineering office then takes as many downloads as there are files, and as many attachments in the email.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">📦 <strong>An entry in the Actions menu</strong> &mdash; "Download attachments (ZIP)", on the record as well as on a selection in the list.</li>
+    <li style="line-height: 1.6; color: #374151;">🗂️ <strong>One folder per record</strong> when the selection holds several, and duplicate file names numbered.</li>
+    <li style="line-height: 1.6; color: #374151;">🔒 <strong>Your access rights, nothing more</strong> &mdash; files are read with the rights of whoever requests them; attachments of a record they cannot read stay out of the archive.</li>
+    <li style="line-height: 1.6; color: #374151;">⚙️ <strong>Model by model</strong> &mdash; you choose where the entry appears, with a toggle.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Real screenshots</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. One click, one ZIP</h3>
+  <p style="line-height: 1.6; color: #374151;">"Download attachments (ZIP)" sits in the Actions menu of the quotation, and of a selection in the list.</p>
+  <p><img src="screenshot_01_menu.png" alt="Actions menu of a quotation with the ZIP download entry" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. You choose the models</h3>
+  <p style="line-height: 1.6; color: #374151;">A toggle per model: here quotations and sales orders, contacts and tasks.</p>
+  <p><img src="screenshot_02_models.png" alt="Models with the bulk attachment download enabled" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">A file name never becomes a path: an attachment named <code>../../etc/passwd</code> would otherwise write outside its folder for whoever extracts the archive.</li>
+    <li style="line-height: 1.6; color: #374151;">Binary field values &mdash; a logo, a photo &mdash; and attachments served by a URL are left out: the former are not attachments, the latter have nothing to archive.</li>
+    <li style="line-height: 1.6; color: #374151;">Two safeguards: 200 records per download, and an adjustable maximum size. A refusal shows in a dialog box, never in a browser error page.</li>
+    <li style="line-height: 1.6; color: #374151;"><strong>Open source</strong> module, LGPL-3 license &mdash; no subscription, no external dependency.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Going further</h2>
+  <p style="line-height: 1.6; color: #374151;">Getting files out is one thing, organizing them is another. The OdooSkills range offers document management with folders, tags and access rights, an orphan attachment cleaner, and document upload by the customer from their portal.</p>
+
+  <p style="line-height: 1.6; color: #6b7280;">LGPL-3 license &mdash; compatible with Odoo 19.0 Community and Enterprise. Support: apps@odooskills.com.</p>
+
+</section>

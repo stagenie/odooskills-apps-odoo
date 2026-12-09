@@ -1,0 +1,52 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">Oski Access Core</h1>
+    <p style="color: #6b7280; font-size: 17px;">The shared foundation behind every dimension-based access control in Odoo Community.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">
+    Odoo Community cannot restrict access to a specific dimension — an accounting journal, a warehouse, an HR department, a sales team — for a given user or group. Administrators must choose between opening everything or locking everything down, with nothing in between. This module lays the shared foundations used by every OdooSkills dimension security module: a single install is enough to enable any pro add-on of the suite.
+  </p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">🔒 <strong>Reusable access mixin</strong> — a common user-or-group structure, with read-only or full access level, shared by every module of the suite.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">⚡ <strong>Smart level resolution</strong> — personal rights and rights inherited from groups are combined automatically; the most permissive level applies.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">🧩 <strong>Odoo 19 category and privilege</strong> — each add-on's security groups are neatly organized under the "Oski Access" category in user settings.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">📊 <strong>Foundation for the pro modules</strong> — each dimension add-on (journal, warehouse, department, team…) inherits directly from this core with no duplicated code.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Real screenshots</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. One restriction group per dimension</h3>
+  <p style="line-height: 1.6; color: #374151;">Each module adds its own group under the Oski Access privilege. A user is restricted only once added to it.</p>
+  <p><img src="screenshot_01_groupes_oski_access.png" alt="Groups list filtered on the Oski Access restriction groups" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. Members and allowed scope on the group</h3>
+  <p style="line-height: 1.6; color: #374151;">The group form shows its members and, in the tabs added by each module, the scope it grants.</p>
+  <p><img src="screenshot_02_groupe_detail.png" alt="Restricted Project Access group with its member" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">✅ <strong>Open source (LGPL-3)</strong> — it costs nothing and unlocks the whole Dimension Security suite.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">🔒 <strong>Single prerequisite</strong> — one module to install to enable any pro add-on of the suite: journals, warehouses, departments, sales teams, contact tags, projects, PoS…</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">⚡ <strong>No technical overhead</strong> — an abstract model with no database table, zero performance impact until a pro add-on is enabled.</li>
+    <li style="line-height: 1.6; color: #374151; margin-bottom: 8px;">📊 <strong>Clean architecture</strong> — the access-level resolution logic is centralized here, tested once, and reliable for every module that depends on it.</li>
+  </ul>
+
+  <div style="background: #f8f9fb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 18px 20px; margin: 28px 0;">
+    <h3 style="font-size: 17px; font-weight: 700; margin: 0 0 8px; color: #714B67;">Part of the Dimension Security suite</h3>
+    <p style="line-height: 1.6; color: #374151; margin: 0 0 10px;">This foundation is the prerequisite for the pro add-ons, each restricting access along a business dimension:</p>
+    <ul style="padding-left: 20px; margin: 0;">
+      <li style="line-height: 1.6; color: #374151;"><strong>oski_account_journal_security</strong> — restriction by accounting journal</li>
+      <li style="line-height: 1.6; color: #374151;"><strong>oski_hr_department_security</strong> — restriction by HR department</li>
+      <li style="line-height: 1.6; color: #374151;"><strong>oski_sale_team_security</strong> — restriction by sales team</li>
+      <li style="line-height: 1.6; color: #374151;"><strong>oski_stock_location_security</strong> — restriction by stock location</li>
+      <li style="line-height: 1.6; color: #374151;"><strong>oski_cost_margin_security</strong> — hides cost and margin</li>
+      <li style="line-height: 1.6; color: #374151;">and 11 other dimensions (analytic, contact tag, project, PoS, pricelist…)</li>
+    </ul>
+  </div>
+
+  <p style="line-height: 1.6; color: #6b7280;">License LGPL-3 — open source, compatible with Odoo 19.0. Support: <a href="mailto:apps@odooskills.com" style="color:#714B67;">apps@odooskills.com</a>.</p>
+
+</section>

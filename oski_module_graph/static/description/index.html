@@ -1,0 +1,35 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">Module Dependency Graph</h1>
+    <p style="color: #6b7280; font-size: 17px;">See at a glance what holds up what in your database, in SVG.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">The Apps list tells you what is installed. It does not tell you what holds up what: which module would collapse if you uninstalled that one, how many layers separate a customization from the core, or why one update drags twelve others along with it.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">🗺️ <strong>One level per depth</strong> — each module sits on the level of its longest dependency chain, so that no arrow ever points back up.</li>
+    <li style="line-height: 1.6; color: #374151;">🎯 <strong>From any module</strong> — a button on its form draws its own tree, without going through the whole database.</li>
+    <li style="line-height: 1.6; color: #374151;">🖥️ <strong>Drawn by the server</strong> — no third-party library, no network call, nothing to load: SVG produced in Python.</li>
+    <li style="line-height: 1.6; color: #374151;">📏 <strong>It refuses the unreadable</strong> — beyond sixty modules, the graph says so and asks you to narrow down rather than render an unusable image.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Real screenshot</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. What a module really depends on</h3>
+  <p style="line-height: 1.6; color: #374151;">From the module's form, one button draws its dependency tree: here the customer portal, ten modules and twenty-three dependencies, base at the top.</p>
+  <p><img src="screenshot_01_graph.png" alt="Dependency graph of the Customer Portal module" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">A database audit, a project takeover, a risky uninstall: three moments when this drawing replaces half a day of reading manifests.</li>
+    <li style="line-height: 1.6; color: #374151;">A dependency outside the scope is left out of the drawing: never an arrow pointing to a missing node.</li>
+    <li style="line-height: 1.6; color: #374151;"><strong>Open source</strong> module, LGPL-3 license — no subscription, no external dependency.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Going further</h2>
+  <p style="line-height: 1.6; color: #374151;">Understanding your instance also means reading its logs: who logged in, who changed what, what left the database, which scheduled actions fail. The OdooSkills range includes a complete family of operations tools.</p>
+
+  <p style="line-height: 1.6; color: #6b7280;">LGPL-3 license — compatible with Odoo 19.0 Community and Enterprise. Support: apps@odooskills.com.</p>
+
+</section>

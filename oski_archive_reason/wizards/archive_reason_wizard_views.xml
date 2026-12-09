@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_oski_archive_reason_wizard_form" model="ir.ui.view">
+        <field name="name">oski.archive.reason.wizard.form</field>
+        <field name="model">oski.archive.reason.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Archive Reason">
+                <group>
+                    <field name="reason" placeholder="Why archive this record?"/>
+                </group>
+                <footer>
+                    <button name="action_confirm" type="object" string="Archive"
+                            class="btn-primary"/>
+                    <button string="Discard" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>
