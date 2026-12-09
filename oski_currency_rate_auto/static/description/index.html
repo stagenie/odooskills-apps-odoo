@@ -1,0 +1,43 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">Automatic Currency Rates</h1>
+    <p style="color: #6b7280; font-size: 17px;">Rates update on their own, from the European Central Bank.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">Odoo Community can keep a table of exchange rates; it cannot fill it. So every morning someone copies rates by hand &mdash; or nobody does, and conversions drift silently on invoices, purchases and reports.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">🏦 <strong>A public, free source</strong> &mdash; the ECB reference rates. No API key, no account to open.</li>
+    <li style="line-height: 1.6; color: #374151;">🧭 <strong>Your currency is the pivot</strong>, whatever it is. The ECB publishes in euros; the module does the division. A company in dollars gets rates seen from the dollar.</li>
+    <li style="line-height: 1.6; color: #374151;">🔁 <strong>A single rate per currency per day</strong> &mdash; a second run corrects the day's rate instead of adding another one.</li>
+    <li style="line-height: 1.6; color: #374151;">😴 <strong>The scheduled action sleeps until someone asks for it</strong> &mdash; an installed module does not call the ECB every night without consent.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Real screenshots</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. One checkbox, one source, one date</h3>
+  <p style="line-height: 1.6; color: #374151;">The tab added to the company: the toggle, the source, the time of the last successful update and a button for an immediate one. If an update fails, the error shows here.</p>
+  <p><img src="screenshot_01_company.png" alt="Exchange Rates tab on the company: automatic rates, European Central Bank, last rate update" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. The history fills itself</h3>
+  <p style="line-height: 1.6; color: #374151;">ECB reference rates, one per working day, seen from the company currency: here the dollar against the pound. Invoices and reports convert with them, with no other setting.</p>
+  <p><img src="screenshot_02_rates.png" alt="US dollar rates per day, expressed against the pound sterling" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">3. Update Now, when you cannot wait</h3>
+  <p style="line-height: 1.6; color: #374151;">The button fetches the day's rates straight away; a second run the same day corrects the day's rate instead of adding another one.</p>
+  <p><img src="screenshot_03_update.png" alt="Notification after Update Now: 4 rates updated" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">One failing company does not stop the others: the error is recorded on the company, and the update carries on.</li>
+    <li style="line-height: 1.6; color: #374151;">Inactive currencies are left aside, and those missing from the feed skip their turn without making the rest fail.</li>
+    <li style="line-height: 1.6; color: #374151;"><strong>Open source</strong> module, LGPL-3 license &mdash; no subscription, no external dependency.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Going further</h2>
+  <p style="line-height: 1.6; color: #374151;">Accurate rates are the foundation; cash management comes next. The OdooSkills range includes a complete Treasury family &mdash; forecasting, bank reconciliation, outstanding balance tracking, customer follow-ups.</p>
+
+  <p style="line-height: 1.6; color: #6b7280;">LGPL-3 license &mdash; compatible with Odoo 20.0 Community and Enterprise. Support: apps@odooskills.com.</p>
+
+</section>

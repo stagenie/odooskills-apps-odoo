@@ -1,0 +1,40 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">Portal Document Upload</h1>
+    <p style="color: #6b7280; font-size: 17px;">You ask, the customer uploads — from their quotation, their invoice, their task.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">The signed purchase order, the insurance certificate, the measurement sheet: these documents arrive by email, get lost in an inbox, and nobody can say which ones are still missing. In Odoo 20, a customer can only send a file from the portal by writing a message in the discussion thread, and only on the pages that display it. Nothing tells them what is expected of them.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">📥 <strong>A "Requested documents" block</strong> on the portal page: document name, details, due date, and the field to upload it.</li>
+    <li style="line-height: 1.6; color: #374151;">📋 <strong>Back-office tracking</strong> — requested, received, cancelled, with overdue items in red.</li>
+    <li style="line-height: 1.6; color: #374151;">🧷 <strong>The file joins the record</strong> as an attachment, and the discussion thread notifies the team.</li>
+    <li style="line-height: 1.6; color: #374151;">🌐 <strong>Quotation, invoice, purchase order, task</strong> — the block hooks into the portal discussion thread, shared by all these pages.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Real screenshots</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. What the customer sees</h3>
+  <p style="line-height: 1.6; color: #374151;">On their quotation, the documents you are waiting for, with details and due dates, and a field to upload each one.</p>
+  <p><img src="screenshot_01_portal.png" alt="Requested documents block on the customer portal" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. What the office sees</h3>
+  <p style="line-height: 1.6; color: #374151;">Requested, received or overdue in red, with a link back to the quotation. The received file stays attached to its request.</p>
+  <p><img src="screenshot_02_requests.png" alt="Back-office list of requested documents" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">Uploading is authorized on the <strong>record</strong>, through the portal's own mechanism — read rights or access token. A stolen request link is useless on its own.</li>
+    <li style="line-height: 1.6; color: #374151;">Accepted extensions and maximum size are configurable. A rejected file brings the customer back to their page <strong>with the reason</strong>, never to an error page.</li>
+    <li style="line-height: 1.6; color: #374151;">In a company, the named person is not always the one who uploads: the other contacts of the same company can do it too.</li>
+    <li style="line-height: 1.6; color: #374151;"><strong>Open source</strong> module, LGPL-3 license — no subscription, no dependency on a business module.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Going further</h2>
+  <p style="line-height: 1.6; color: #374151;">Receiving the document is a start; filing it, getting it signed and finding it again is what comes next. The OdooSkills range offers complete document management, electronic signature with certificate, and bulk download of a record's attachments.</p>
+
+  <p style="line-height: 1.6; color: #6b7280;">LGPL-3 license — compatible with Odoo 20.0 Community and Enterprise. Support: apps@odooskills.com.</p>
+
+</section>

@@ -1,0 +1,62 @@
+<section style="max-width: 860px; margin: 0 auto; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; color: #111827;">
+
+  <div style="text-align: center; padding: 28px 16px;">
+    <h1 style="font-size: 30px; font-weight: 700; margin-bottom: 8px;">Resource Rental</h1>
+    <p style="color: #6b7280; font-size: 17px;">Rent out vehicles, rooms, machinery or equipment — booking, pickup/return and invoicing in a single flow.</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #374151;">Odoo Community does not handle rentals: sales orders get repurposed, availability lives in a spreadsheet,
+  and nothing prevents booking the same resource twice on the same dates.
+  Nobody knows what goes out today, what must come back tomorrow, or which deposit is still to be returned.</p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">What it adds</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">📦 <strong>Fleet of individual resources</strong> — describe each asset (vehicle, room, machine, equipment) by category, with its hourly / daily / weekly / monthly price grid.</li>
+    <li style="line-height: 1.6; color: #374151;">📅 <strong>Booking without double-booking</strong> — overlapping dates on the same resource are blocked automatically; unavailability periods (maintenance, breakdown) are set by hand.</li>
+    <li style="line-height: 1.6; color: #374151;">🔁 <strong>Clear pickup → return flow</strong> — quotation, reserved, ongoing, returned, invoiced: each rental follows a clean cycle with a condition report at pickup and at return.</li>
+    <li style="line-height: 1.6; color: #374151;">💰 <strong>Deposit &amp; invoicing</strong> — deposit tracking and customer invoice generation (<code style="background:#f8f9fb;padding:2px 6px;border-radius:5px;">account.move</code>) directly from the rental.</li>
+    <li style="line-height: 1.6; color: #374151;">⏰ <strong>Late return alerts</strong> — a scheduled action spots overdue returns so you can follow up without watching a spreadsheet.</li>
+  </ul>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">In screenshots</h2>
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">1. One rental, from quote to return</h3>
+  <p style="line-height: 1.6; color: #374151;">Resources, dates, prices and deposit on one order; pickup and return are logged with their condition report.</p>
+  <p><img src="screenshot_01_rental_order.png" alt="Ongoing rental order with its resources, deposit and history" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">2. Every rental and its status</h3>
+  <p style="line-height: 1.6; color: #374151;">Quotations, reserved, ongoing, returned and invoiced — late returns stand out in red.</p>
+  <p><img src="screenshot_02_rentals.png" alt="List of rental orders by status" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">3. Your rental fleet</h3>
+  <p style="line-height: 1.6; color: #374151;">Each resource with its photo, category and daily price.</p>
+  <p><img src="screenshot_03_fleet.png" alt="Kanban of rental resources" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">4. Who has what, and when</h3>
+  <p style="line-height: 1.6; color: #374151;">The calendar shows every booking of the month by customer and resource.</p>
+  <p><img src="screenshot_04_calendar.png" alt="Calendar of rental bookings" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">5. Late returns are charged</h3>
+  <p style="line-height: 1.6; color: #374151;">The late fee is computed from the actual return date and added to the invoice.</p>
+  <p><img src="screenshot_05_late_return.png" alt="Returned rental with late fee and late ribbon" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h3 style="font-size: 18px; font-weight: 600; margin: 20px 0 8px; color: #374151;">6. Hour, day, week and month rates</h3>
+  <p style="line-height: 1.6; color: #374151;">Set the rates you use; a rental never costs more than the next tier up. Maintenance blocks the calendar.</p>
+  <p><img src="screenshot_06_resource.png" alt="Resource form with rates and deposit" style="max-width: 100%; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 4px 14px rgba(0,0,0,.07); margin: 10px 0;"/></p>
+
+  <h2 style="font-size: 22px; font-weight: 700; margin: 28px 0 12px; color: #714B67;">Why install it</h2>
+  <ul style="padding-left: 20px;">
+    <li style="line-height: 1.6; color: #374151;">Real rental management on Odoo <strong>Community</strong>, without repurposing Sales or switching editions.</li>
+    <li style="line-height: 1.6; color: #374151;">Generic: the same module covers renting vehicles, rooms, machinery or equipment.</li>
+    <li style="line-height: 1.6; color: #374151;">Double-booking becomes impossible: no more booking conflicts discovered on pickup day.</li>
+  </ul>
+
+  <div style="background: #f8f9fb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 18px 20px; margin: 28px 0;">
+    <h3 style="font-size: 17px; font-weight: 700; margin: 0 0 8px; color: #714B67;">Core of the Rental suite</h3>
+    <p style="line-height: 1.6; color: #374151; margin: 0;">Extend this open-source core with <strong>Online Booking</strong> (public catalog and customer portal),
+    <strong>Online Payment</strong> (down payment or full amount, automatic confirmation) and <strong>Gantt Planning</strong>
+    (rescheduling by drag and drop).</p>
+  </div>
+
+  <p style="line-height: 1.6; color: #6b7280;">Open-source module, LGPL-3 — compatible with Odoo 20.0 Community &amp; Enterprise. Support: apps@odooskills.com.</p>
+
+</section>
