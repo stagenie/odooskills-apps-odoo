@@ -1,6 +1,6 @@
 {
     "name": "Login Page Branding",
-    "version": "19.0.1.0.1",
+    "version": "19.0.1.0.2",
     "category": "Technical",
     "summary": "Show your brand from the login screen: custom background color, accent color and logo, without code.",
     "description": """
@@ -10,7 +10,7 @@ an accent color (buttons, links) and a logo for each company
 — directly from Settings, without changing the source code.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["web", "base_setup"],

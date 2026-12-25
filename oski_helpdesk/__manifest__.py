@@ -4,7 +4,7 @@
     "category": "Services/Helpdesk",
     "summary": "Handle customer requests without losing a single one: numbered tickets, email alias, balanced assignment, kanban by stage.",
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base", "mail"],

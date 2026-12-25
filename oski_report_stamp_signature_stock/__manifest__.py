@@ -5,7 +5,7 @@
     "category": "Inventory/Inventory",
     "summary": "Company stamp and signature on delivery slips.",
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

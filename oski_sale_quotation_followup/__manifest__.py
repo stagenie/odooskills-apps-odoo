@@ -14,7 +14,7 @@ It writes to the customer. To remind the salesperson before the validity
 date, use the separate quotation auto-expiry module: the two coexist.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

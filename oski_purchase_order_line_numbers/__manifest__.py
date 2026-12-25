@@ -17,7 +17,7 @@ request for quotation and purchase order, on screen and on both PDFs
 - No configuration needed.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

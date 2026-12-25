@@ -5,7 +5,7 @@
     "category": "Inventory/Inventory",
     "summary": "Print unit prices, discounts and totals on delivery slips, per customer or company-wide.",
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

@@ -14,7 +14,7 @@ the maximum number of hours you set: no timesheet line is created, its owner
 receives an activity instead.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

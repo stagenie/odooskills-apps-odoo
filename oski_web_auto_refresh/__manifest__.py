@@ -17,7 +17,7 @@ grouping and the page.
 - Administrators manage the refreshed views in Settings > Auto-refreshed views.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

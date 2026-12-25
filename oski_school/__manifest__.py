@@ -20,7 +20,7 @@ tuition fees and online payment, timetable, attendance, grades and
 report cards, teacher workspace, dashboard and communication.
 """,
     'author': 'OdooSkills',
-    'website': 'https://apps.odooskills.com',
+    'website': "https://odooskills.com",
     'support': 'apps@odooskills.com',
     'license': 'LGPL-3',
     'depends': ['mail', 'contacts'],

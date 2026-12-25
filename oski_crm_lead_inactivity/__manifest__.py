@@ -17,7 +17,7 @@ column and row highlighting appear in the pipeline, and a "Dormant" filter
 isolates the deals to follow up on.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["crm"],

@@ -17,7 +17,7 @@ Failures are written on a separate transaction: the action's transaction is
 rolled back when it fails, and the failure is precisely what must be kept.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],

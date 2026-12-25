@@ -5,7 +5,7 @@
     "category": "Technical",
     "summary": "Install this open-source foundation to restrict Odoo access by journal, warehouse, department or team — without changing the source code.",
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],

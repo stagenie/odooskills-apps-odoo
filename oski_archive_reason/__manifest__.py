@@ -16,7 +16,7 @@ Key features:
 - Compatible with multi-selection from the list view
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["mail", "contacts"],

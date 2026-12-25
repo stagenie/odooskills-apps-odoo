@@ -10,7 +10,7 @@ start/pause/finish of an order, timer, produced quantity and component
 consumption. Requires only the standard Manufacturing app.
 """,
     'author': 'OdooSkills',
-    'website': 'https://apps.odooskills.com',
+    'website': "https://odooskills.com",
     'support': 'apps@odooskills.com',
     'license': 'LGPL-3',
     'depends': ['mrp', 'barcodes', 'web'],

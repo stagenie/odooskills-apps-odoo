@@ -14,7 +14,7 @@ lines included) and to the picking operations PDF, taken from the sale order
 line of each move. Nothing to configure.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

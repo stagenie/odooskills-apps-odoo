@@ -22,7 +22,7 @@ a URL, public attachments, those of views, and anything more recent than the
 selected minimum age.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],

@@ -11,7 +11,7 @@ appears in their list view. Odoo's access rights and record rules apply
 normally — the module never writes in sudo.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base", "web"],

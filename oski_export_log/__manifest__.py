@@ -1,6 +1,6 @@
 {
     "name": "Export Log",
-    "version": "19.0.1.0.1",
+    "version": "19.0.1.0.2",
     "category": "Technical",
     "summary": "Know who takes which data out of your database: model, fields, number of rows, date.",
     "description": """
@@ -16,7 +16,7 @@ Exports refused for lack of rights produce no line: the log only records what
 actually left the database.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],
@@ -26,6 +26,7 @@ actually left the database.
     ],
     "data": [
         "security/ir.model.access.csv",
+        "security/oski_export_log_rules.xml",
         "views/oski_export_log_views.xml",
     ],
     "installable": True,

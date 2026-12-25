@@ -11,7 +11,7 @@ run, mails an alert on failure and can copy each backup to an SFTP server.
 Administrators only.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

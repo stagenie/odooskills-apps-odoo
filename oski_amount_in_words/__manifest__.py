@@ -5,7 +5,7 @@
     "category": "Accounting/Accounting",
     "summary": "Print the total amount in words on invoices, with an optional Arabic line.",
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

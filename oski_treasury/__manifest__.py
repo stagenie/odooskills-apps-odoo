@@ -20,7 +20,7 @@
                    '(per-assignment access to registers/safes/banks) are not meant to '
                    'restrict a payment from maintaining its own mirror operation.',
     'author': 'OdooSkills',
-    'website': 'https://apps.odooskills.com',
+    'website': "https://odooskills.com",
     'support': 'apps@odooskills.com',
     'license': 'LGPL-3',
     "images": [

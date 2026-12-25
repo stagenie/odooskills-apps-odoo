@@ -5,7 +5,7 @@
     "category": "Inventory/Purchase",
     "summary": "Amount in words on request for quotation and purchase orders.",
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

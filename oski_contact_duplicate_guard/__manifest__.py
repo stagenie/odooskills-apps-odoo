@@ -11,7 +11,7 @@ are displayed. Email and phone detection can be enabled separately from the
 Settings.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["contacts", "base_setup"],

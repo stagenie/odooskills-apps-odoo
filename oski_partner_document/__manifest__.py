@@ -10,7 +10,7 @@ a computed state (valid, expiring soon, expired). A daily scheduled action
 plans one reminder activity for the responsible user before the expiry date.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

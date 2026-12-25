@@ -16,7 +16,7 @@ System operations (installation, update, scheduled actions) are not logged:
 the log keeps track of human actions, not of maintenance.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],

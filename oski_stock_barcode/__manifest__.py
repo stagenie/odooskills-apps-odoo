@@ -11,7 +11,7 @@ backorder handling, location labels and barcode on the delivery slip.
 "My session" log tracing every scan by the operator.
 Works with any keyboard-wedge scanner (USB/Bluetooth) or the camera.""",
     'author': 'OdooSkills',
-    'website': 'https://apps.odooskills.com',
+    'website': "https://odooskills.com",
     'support': 'apps@odooskills.com',
     'license': 'LGPL-3',
     "images": [

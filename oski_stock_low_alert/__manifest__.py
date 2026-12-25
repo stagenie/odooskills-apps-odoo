@@ -12,7 +12,7 @@ automatically for the inventory manager. Built-in duplicate prevention. No
 technical setup required.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [
