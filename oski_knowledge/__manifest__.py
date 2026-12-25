@@ -5,7 +5,7 @@
     'summary': "Hierarchical knowledge base: article tree, rich editor, shared/private spaces, favorites, trash, search",
     'description': "Notion-style knowledge base for Odoo 18 CE: unlimited hierarchical articles written in Odoo's native HTML editor, shared workspace and private space, ordered favorites, trash, sidebar navigation.",
     'author': 'OdooSkills',
-    'website': 'https://apps.odooskills.com',
+    'website': "https://odooskills.com",
     'support': 'apps@odooskills.com',
     'license': 'LGPL-3',
     "images": [

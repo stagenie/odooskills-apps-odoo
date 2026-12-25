@@ -10,7 +10,7 @@ means no ribbon at all, so a restored production database never shows one by
 mistake.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

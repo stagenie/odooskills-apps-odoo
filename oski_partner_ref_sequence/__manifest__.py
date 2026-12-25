@@ -10,7 +10,7 @@ in the standard Reference field. Codes typed by hand are kept, contacts of a
 company get no code, copies get a new code, and a filter finds duplicate codes.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

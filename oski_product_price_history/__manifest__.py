@@ -25,7 +25,7 @@ range: a price history that wipes itself after thirty days can no longer
 answer the only question anyone asks it.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["product"],

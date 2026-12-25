@@ -14,7 +14,7 @@ reachable through its direct URL. To really forbid access, you need access
 rights — that is the job of the OdooSkills partitioning modules.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],

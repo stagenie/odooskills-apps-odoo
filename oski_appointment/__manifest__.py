@@ -4,7 +4,7 @@
     "category": "Services/Appointment",
     "summary": "Book time slots with no double booking — structured appointment scheduling for Odoo Community",
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["calendar", "resource", "mail"],

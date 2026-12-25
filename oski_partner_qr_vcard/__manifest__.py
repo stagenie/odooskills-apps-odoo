@@ -11,7 +11,7 @@ job position, email, phone, website) is added to their address book
 in one tap — no third-party app required.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["contacts"],

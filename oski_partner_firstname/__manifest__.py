@@ -14,7 +14,7 @@ never touched, and changing the order only rewrites the names still in the
 module's format.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

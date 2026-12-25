@@ -17,7 +17,7 @@ product, description, quantity, unit of measure, unit price and discount.
 - Taxes follow the product and the fiscal position of the quotation, as for any quotation line.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

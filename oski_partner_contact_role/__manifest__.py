@@ -13,7 +13,7 @@ translatable; archived roles disappear from the selector but stay on the
 contacts that already carry them.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

@@ -4,7 +4,7 @@
     "category": "Sales/Subscriptions",
     "summary": "Manage your subscriptions and invoice each customer automatically at the right pace.",
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["sale", "account"],

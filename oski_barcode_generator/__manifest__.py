@@ -22,7 +22,7 @@ code would break the printed labels and the scanners that read them. Numbers
 already taken in the range are skipped, including those from an import.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["product"],

@@ -26,7 +26,7 @@ Accepted extensions and the maximum size are set through system parameters,
 their page with the reason, never to an error page.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["portal"],

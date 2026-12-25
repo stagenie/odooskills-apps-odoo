@@ -19,7 +19,7 @@ Scanning it opens a minimal public page confirming that the document exists.
 - The page asks search engines not to index it.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

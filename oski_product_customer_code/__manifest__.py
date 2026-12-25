@@ -23,7 +23,7 @@ Many customers order with their own reference. This module keeps them.
 - A "Customer Codes" tab on the product and a smart button on the customer.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

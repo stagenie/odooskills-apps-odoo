@@ -20,7 +20,7 @@ under the totals on screen and on the printed PDF.
 - Optional columns in the quotations list.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

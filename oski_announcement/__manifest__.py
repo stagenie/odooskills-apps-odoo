@@ -19,7 +19,7 @@ are stacked, the most recent first.
 - Announcements are managed in Settings > Users & Companies > Announcements (administrators only).
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

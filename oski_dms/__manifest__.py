@@ -5,7 +5,7 @@
     'summary': "Electronic document management: workspaces, versioning, links to business records, per-workspace access rights",
     'description': "Odoo 18 DMS: organize your attachments and files in isolated workspaces, with versioning, preview, links to business records and per-workspace access rights.",
     'author': 'OdooSkills',
-    'website': 'https://apps.odooskills.com',
+    'website': "https://odooskills.com",
     'support': 'apps@odooskills.com',
     'license': 'LGPL-3',
     'depends': ['base', 'mail', 'web'],

@@ -24,7 +24,7 @@ attachments served by a URL are left out — the former are not attachments,
 the latter have no content to archive.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],

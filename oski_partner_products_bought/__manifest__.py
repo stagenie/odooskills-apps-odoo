@@ -23,7 +23,7 @@ the date of the last order and the last net unit price (after discount).
 - Invoices and credit notes are not read: this module counts sales order lines only.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [
