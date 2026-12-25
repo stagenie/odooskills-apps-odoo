@@ -22,7 +22,7 @@ module keeps the history.
 - Confirmed and cancelled orders cannot be revised or restored.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

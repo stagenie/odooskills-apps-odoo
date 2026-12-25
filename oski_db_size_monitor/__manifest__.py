@@ -16,7 +16,7 @@ tables and the attachments per model.
 - Read-only: the module only reads sizes, it never deletes or cleans anything.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

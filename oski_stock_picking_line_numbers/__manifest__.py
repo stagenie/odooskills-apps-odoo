@@ -20,7 +20,7 @@ every transfer: receipts, deliveries and internal transfers.
 - No configuration needed.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

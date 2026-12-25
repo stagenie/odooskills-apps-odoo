@@ -9,7 +9,7 @@ calendar periods with previous-period comparison, favorites and auto-refresh.
 Each widget reads its data with the logged-in user's access rights
 (owner / read-sharing by group rules).""",
     'author': 'OdooSkills',
-    'website': 'https://apps.odooskills.com',
+    'website': "https://odooskills.com",
     'support': 'apps@odooskills.com',
     'license': 'LGPL-3',
     "images": [

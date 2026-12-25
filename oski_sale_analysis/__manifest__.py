@@ -11,7 +11,7 @@ segments, dormant customers, backlog of lines still to deliver or invoice,
 and quotation conversion per salesperson and month.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

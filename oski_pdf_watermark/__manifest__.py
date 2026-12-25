@@ -22,7 +22,7 @@ When a print job groups documents that call for different watermarks, none
 is applied: better to mark nothing than to mark wrongly.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["web"],

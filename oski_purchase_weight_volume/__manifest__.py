@@ -19,7 +19,7 @@ purchase order, under the totals on screen and on the printed PDF.
 - Optional columns in the purchase order lists.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

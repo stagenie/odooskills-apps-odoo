@@ -10,7 +10,7 @@ on the invoice form. The chosen comment is automatically copied into the Odoo na
 printed natively in the PDF — no QWeb report change required.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

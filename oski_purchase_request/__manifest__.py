@@ -11,7 +11,7 @@ quotation grouped by vendor. Ordered quantities are followed per line; a
 cancelled RFQ frees the quantity again.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

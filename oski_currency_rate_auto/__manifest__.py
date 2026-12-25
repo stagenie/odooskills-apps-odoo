@@ -18,7 +18,7 @@ network failure is recorded on the company and does not interrupt the
 others.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],

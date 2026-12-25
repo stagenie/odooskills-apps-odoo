@@ -13,7 +13,7 @@ receipt, three-way backlog (to receive, received not billed, billed not
 received) and vendor dependency per product category.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

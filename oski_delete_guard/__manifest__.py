@@ -13,7 +13,7 @@ System operations (installation, upgrade, uninstallation, scheduled actions) are
 never blocked: the guard protects the interface, not maintenance.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],

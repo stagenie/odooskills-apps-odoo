@@ -25,7 +25,7 @@ hundred thousand does not call for the same response.
 Both requirements are set per company, in the CRM settings.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["crm"],

@@ -19,7 +19,7 @@ Automatic product internal reference
 - "Duplicate Reference" filter on the product lists.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

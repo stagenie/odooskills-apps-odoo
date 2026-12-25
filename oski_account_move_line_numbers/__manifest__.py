@@ -17,7 +17,7 @@ printed PDF.
 - The column is first in the invoice lines table and at the start of the PDF.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

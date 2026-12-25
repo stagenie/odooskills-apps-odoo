@@ -9,7 +9,7 @@ from the portal and website pages, for each company that keeps the setting on. T
 name, logo, contact details and unfollow link stay in place.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

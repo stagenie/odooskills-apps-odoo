@@ -16,7 +16,7 @@ Failures are written in a transaction of their own: a refused attempt rolls back
 and a record written in the login's transaction would disappear along with it.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["base"],

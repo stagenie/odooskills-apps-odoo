@@ -5,7 +5,7 @@
     "category": "Inventory/Purchase",
     "summary": "Company stamp and signature on purchase orders.",
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

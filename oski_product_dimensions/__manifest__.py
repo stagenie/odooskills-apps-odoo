@@ -18,7 +18,7 @@ adds a length, a width and a height next to them.
 - Available on the product form and on the variant form.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "images": [

@@ -24,7 +24,7 @@ checking the current week would accuse everyone of a delay that does not
 exist yet.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["hr_timesheet"],

@@ -7,7 +7,7 @@
 Generic rental management: individual resources, bookings, pickup/return with condition report, deposit, invoicing, late return alerts.
 """,
     'author': 'OdooSkills',
-    'website': 'https://apps.odooskills.com',
+    'website': "https://odooskills.com",
     'support': 'apps@odooskills.com',
     'license': 'LGPL-3',
     'depends': ['base', 'mail', 'account', 'product'],

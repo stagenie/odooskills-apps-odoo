@@ -23,7 +23,7 @@ are excluded by default: they balance the entry, they neither consume nor
 produce anything.
 """,
     "author": "OdooSkills",
-    "website": "https://apps.odooskills.com",
+    "website": "https://odooskills.com",
     "support": "apps@odooskills.com",
     "license": "LGPL-3",
     "depends": ["account"],
